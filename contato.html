@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Novembro Azul</title>
+    <link rel="stylesheet" href="contato.css">
+</head>
+<body>
+    <!-- Navegação -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>Novembro Azul</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="prevencao.html">Prevenção</a></li>
+                <li><a href="recursos.html">Recursos</a></li>
+                <li><a href="contato.html" class="active">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-secondary">
+        <div class="hero-content">
+            <h2>Entre em Contato</h2>
+            <p>Tire suas dúvidas e saiba mais sobre o Novembro Azul</p>
+        </div>
+    </section>
+
+    <!-- Seção de Contato -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-content">
+                <!-- Formulário de Contato -->
+                <div class="contact-form-wrapper">
+                    <h2>Formulário de Contato</h2>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nome Completo *</label>
+                            <input type="text" id="name" name="name" required placeholder="Digite seu nome completo">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">E-mail *</label>
+                            <input type="email" id="email" name="email" required placeholder="seu.email@exemplo.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Telefone</label>
+                            <input type="tel" id="phone" name="phone" placeholder="(11) 99999-9999">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Assunto *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Selecione um assunto</option>
+                                <option value="duvida">Dúvida sobre prevenção</option>
+                                <option value="informacoes">Informações sobre exames</option>
+                                <option value="apoio">Buscar apoio</option>
+                                <option value="evento">Informações sobre eventos</option>
+                                <option value="outro">Outro</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Mensagem *</label>
+                            <textarea id="message" name="message" rows="6" required placeholder="Digite sua mensagem aqui..."></textarea>
+                        </div>
+
+                        <div class="form-group checkbox">
+                            <input type="checkbox" id="privacy" name="privacy" required>
+                            <label for="privacy">Concordo com a política de privacidade *</label>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Enviar Mensagem</button>
+                    </form>
+                </div>
+
+                <!-- Informações de Contato -->
+                <div class="contact-info-wrapper">
+                    <h2>Informações de Contato</h2>
+                    
+                    <div class="contact-info-item">
+                        <div class="info-icon">📍</div>
+                        <div class="info-content">
+                            <h3>Endereço</h3>
+                            <p>Rua da Saúde, 123<br>São Paulo - SP<br>CEP: 01234-567</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="info-icon">📞</div>
+                        <div class="info-content">
+                            <h3>Telefone</h3>
+                            <p>(11) 3000-0000<br>(11) 99999-9999</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="info-icon">✉️</div>
+                        <div class="info-content">
+                            <h3>E-mail</h3>
+                            <p>contato@novembroazul.com.br<br>info@novembroazul.com.br</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="info-icon">⏰</div>
+                        <div class="info-content">
+                            <h3>Horário de Funcionamento</h3>
+                            <p>Segunda a Sexta: 8h às 18h<br>Sábado: 9h às 13h<br>Domingo: Fechado</p>
+                        </div>
+                    </div>
+
+                    <!-- Botão WhatsApp -->
+                    <div class="whatsapp-section">
+                        <h3>Fale Conosco no WhatsApp</h3>
+                        <p>Envie uma mensagem rápida para nosso atendimento</p>
+                        <button class="whatsapp-btn" id="whatsappBtn">
+                            💬 Enviar Mensagem WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Redes Sociais -->
+    <section class="social-section">
+        <div class="container">
+            <h2>Siga-nos nas Redes Sociais</h2>
+            <div class="social-links">
+                <a href="#" class="social-link facebook">
+                    <span>f</span>
+                    <p>Facebook</p>
+                </a>
+                <a href="#" class="social-link instagram">
+                    <span>📷</span>
+                    <p>Instagram</p>
+                </a>
+                <a href="#" class="social-link twitter">
+                    <span>𝕏</span>
+                    <p>Twitter</p>
+                </a>
+                <a href="#" class="social-link youtube">
+                    <span>▶</span>
+                    <p>YouTube</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Novembro Azul - Conscientização sobre Saúde do Homem. Todos os direitos reservados.</p>
+            <p>Este site é informativo. Consulte sempre um profissional de saúde para orientação médica.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Manipulação do formulário de contato
+        const contactForm = document.getElementById('contactForm');
+        
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Obter valores do formulário
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+            
+            // Simular envio (em produção, isso seria enviado para um servidor)
+            alert(`Obrigado, ${name}!\n\nSua mensagem foi recebida. Entraremos em contato em breve.\n\nE-mail: ${email}`);
+            
+            // Limpar formulário
+            contactForm.reset();
+        });
+
+        // Botão WhatsApp
+        const whatsappBtn = document.getElementById('whatsappBtn');
+        
+        whatsappBtn.addEventListener('click', function() {
+            // Número fictício de WhatsApp (formato: 55 + DDD + número)
+            const phoneNumber = '5511999999999'; // Número fictício
+            
+            // Mensagem pré-definida
+            const message = 'Olá! Gostaria de saber mais sobre o Novembro Azul e os serviços de prevenção do câncer de próstata.';
+            
+            // Criar URL do WhatsApp
+            const whatsappURL = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+            
+            // Abrir WhatsApp
+            window.open(whatsappURL, '_blank');
+        });
+    </script>
+</body>
+</html>
